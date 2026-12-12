@@ -201,7 +201,10 @@ version = "0.7.9"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
+    { name = "multidict", version = "7.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "multidict", version = "7.2.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "packaging" },
+    { name = "yarl" },
 ]
 
 [package.dev-dependencies]
@@ -216,7 +219,9 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "aiohttp", specifier = ">=3.8,<4.0" },
+    { name = "multidict" },
     { name = "packaging", specifier = ">=22.0" },
+    { name = "yarl" },
 ]
 
 [package.metadata.requires-dev]
