@@ -24,10 +24,11 @@ Installing
 
     $ pip install aioresponses
 
-Supported versions
-------------------
-- Python 3.10+
-- aiohttp>=3.8,<4.0
+Compatibility
+-------------
+See ``requires-python`` and the ``aiohttp`` dependency in ``pyproject.toml``
+for supported versions. The test matrix exercises the HTTP client compatibility
+layer described in ``docs/sparkles-maintenance.md``.
 
 Usage
 --------
